@@ -1,0 +1,11 @@
+=== Dependency Night Watch Activity Log ===
+Start: 2026-12-23 08:01:02 -08:00
+Activity: Created a new activity log. Earlier work is not claimed in this log.
+
+2026-12-23 08:04:45 -08:00 - Backend health check: SUCCESS. Status: healthy.
+2026-12-23 21:39:07 +05:30 - Frontend HTTP check: SUCCESS. HTTP status: 200 OK.
+2026-12-23 21:49:01 +05:30 - Dependency scan completed successfully. Dependencies: 3; vulnerabilities: 111; Critical: 6; High: 24. Results matched the previous test.
+2026-12-23 22:00:28 +05:30 - Local Qwen2.5-Coder:7b test successful. Dashboard displayed AI analytics successfully.
+2026-12-23 22:14:31 +05:30 - Pull-the-plug test: SUCCESS. Ollama stopped; dependency vulnerability scan still returned results without AI.
+2026-12-23 22:17:22 +05:30 - AI recovery test: SUCCESS. Restarted Qwen2.5-Coder:7b; dashboard AI analytics appeared again.
+2026-12-23 22:26:30 +05:30 - Invalid file test: invalid_test.txt was accepted; scanner reported no vulnerabilities and AI security summary appeared. File validation needs improvement.
